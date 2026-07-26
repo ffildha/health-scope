@@ -70,4 +70,4 @@ HEALTH-SCOPE is a Flask-powered web application that uses machine learning to pr
 
 ---
 
-**Developed with ❤️ by [Fildha](https://github.com/ffildha)**
+
